@@ -1,8 +1,11 @@
 [{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "com.sportekready.playplank",
-        "sha256_cert_fingerprints": ["B8:78:3E:C2:41:46:21:2E:5E:01:9E:5E:F6:25:49:E7:12:CA:EB:02:32:C7:8A:D4:B3:3A:0F:41:69:4E:1E:7E"]
-      }
-    }]
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.sportekready.playplank",
+    "sha256_cert_fingerprints": [
+      "C3:2A:D0:A5:1B:F0:49:EC:C5:6A:88:AE:91:60:20:AD:6B:AC:CF:82:4A:89:79:8C:52:22:16:E1:62:5C:62:C1",
+      "B8:78:3E:C2:41:46:21:2E:5E:01:9E:5E:F6:25:49:E7:12:CA:EB:02:32:C7:8A:D4:B3:3A:0F:41:69:4E:1E:7E"
+    ]
+  }
+}]
